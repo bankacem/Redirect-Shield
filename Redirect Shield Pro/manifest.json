@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Redirect Shield: Stop Auto-Redirects & Popups",
+  "version": "2.2.1",
+  "description": "Block unwanted redirects, strip tracking parameters from URLs, and stop tracking attempts. Secure and clean browsing experience.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png"
+    },
+    "default_title": "Redirect Shield"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "contextMenus",
+    "notifications",
+    "webNavigation"
+  ],
+  "commands": {
+    "toggle-shield": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "Toggle Redirect Shield Protection"
+    },
+    "whitelist-current": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+W",
+        "mac": "Command+Shift+W"
+      },
+      "description": "Whitelist Current Site"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "anti_redirect_rules",
+        "enabled": true,
+        "path": "rules/rules.json"
+      }
+    ]
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

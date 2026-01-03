@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirect Shield Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <span class="icon">🛡️</span>
+            <h1>Redirect Shield</h1>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-tab="general">General</button>
+            <button class="nav-btn" data-tab="whitelist">Whitelist (Allowed)</button>
+            <button class="nav-btn" data-tab="blacklist">Blacklist (Blocked)</button>
+            <button class="nav-btn" data-tab="logs">Activity Log</button>
+            <button class="nav-btn" data-tab="about">About</button>
+        </nav>
+    </div>
+
+    <main class="content">
+        <!-- General Settings -->
+        <section id="general" class="tab-content active">
+            <h2>General Settings</h2>
+            <div class="card">
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Enable Protection</h3>
+                        <p>Turn all protection features on or off.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="masterToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>Show Block Counter</h3>
+                        <p>Display the number of blocked threats on the extension icon.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="badgeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>🔒 Lock Settings</h3>
+                        <p>Require password to modify whitelist/blacklist.</p>
+                    </div>
+                    <button id="setupPasswordBtn" class="btn-primary">Setup Lock</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Whitelist -->
+        <section id="whitelist" class="tab-content">
+            <h2>Whitelist</h2>
+            <p class="description">Websites in this list will never be scanned or blocked.</p>
+
+            <div class="list-manager">
+                <div class="input-group">
+                    <input type="text" id="whitelistInput" placeholder="example.com">
+                    <button id="addWhitelist" class="btn-primary">Add</button>
+                </div>
+                <ul id="whitelistList" class="domain-list"></ul>
+                <div id="whitelistEmpty" class="empty-state">No whitelisted domains</div>
+            </div>
+        </section>
+
+        <!-- Blacklist -->
+        <section id="blacklist" class="tab-content">
+            <h2>Blacklist (Custom Block)</h2>
+            <p class="description">Manually add websites you want to block completely.</p>
+
+            <div class="list-manager">
+                <div class="input-group">
+                    <input type="text" id="blacklistInput" placeholder="bad-site.com">
+                    <button id="addBlacklist" class="btn-danger">Block</button>
+                </div>
+                <ul id="blacklistList" class="domain-list"></ul>
+                <div id="blacklistEmpty" class="empty-state">No manually blocked domains</div>
+            </div>
+        </section>
+
+        <!-- Activity Log -->
+        <section id="logs" class="tab-content">
+            <div class="section-header">
+                <h2>Activity Log</h2>
+                <button id="clearLogs" class="btn-text text-danger">Clear Logs</button>
+            </div>
+            <p class="description">Recent blocked threats and redirects.</p>
+
+            <div class="card no-padding">
+                <table class="log-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Type</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody id="logTableBody">
+                        <!-- Logs here -->
+                    </tbody>
+                </table>
+                <div id="logsEmpty" class="empty-state">No activity recorded yet</div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="tab-content">
+            <h2>About</h2>
+            <div class="card">
+                <p><strong>Redirect Shield</strong> Version 2.2.1</p>
+                <p>Developed to protect your privacy and prevent unwanted redirects.</p>
+                <div class="actions">
+                    <button id="resetAll" class="btn-text text-danger">Factory Reset</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="options.js"></script>
+</body>
+
+</html>

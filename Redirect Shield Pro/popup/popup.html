@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirect Shield</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="icon">🛡️</span>
+            <h1>Redirect Shield</h1>
+        </div>
+        <div class="status-indicator" id="statusIndicator"></div>
+    </header>
+
+    <nav class="tabs">
+        <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+        <button class="tab-btn" data-tab="whitelist">Whitelist</button>
+    </nav>
+
+    <main>
+        <!-- Dashboard Tab -->
+        <div id="dashboard" class="tab-content active">
+            <div class="card protection-card">
+                <div class="card-header">
+                    <h3>Protection Status</h3>
+                    <label class="switch">
+                        <input type="checkbox" id="shieldToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <p id="statusMessage" class="status-text">Loading...</p>
+            </div>
+
+            <div class="card stats-card">
+                <h3>Threats Blocked</h3>
+                <div class="stat-number" id="blockedCount">0</div>
+                <button id="resetStats" class="btn-text">Reset Counter</button>
+            </div>
+
+            <div class="card strict-mode-card">
+                <div class="card-header">
+                    <h3>🚨 Strict Mode</h3>
+                    <label class="switch">
+                        <input type="checkbox" id="strictModeToggle">
+                        <span class="slider strict"></span>
+                    </label>
+                </div>
+                <p class="strict-description">Block ALL third-party content on current site</p>
+            </div>
+
+            <div class="card actions-card">
+                <h3>⚙️ Quick Actions</h3>
+                <button id="openAnalytics" class="btn-secondary full-width" style="margin-bottom: 8px;">📊 View
+                    Analytics</button>
+                <button id="exportSettings" class="btn-secondary full-width" style="margin-bottom: 8px;">💾 Export
+                    Settings</button>
+                <button id="importSettings" class="btn-secondary full-width" style="margin-bottom: 8px;">📥 Import
+                    Settings</button>
+            </div>
+
+            <button id="openOptions" class="btn-secondary full-width">Advanced Settings</button>
+        </div>
+
+        <!-- Whitelist Tab -->
+        <div id="whitelist" class="tab-content">
+            <div class="input-group">
+                <input type="text" id="whitelistInput" placeholder="example.com">
+                <button id="addWhitelist" class="btn-primary">Add</button>
+            </div>
+            <div class="whitelist-container">
+                <ul id="whitelistList">
+                    <!-- List items will be added here -->
+                </ul>
+                <div id="emptyState" class="empty-state" style="display: none;">
+                    <p>No whitelisted domains</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <input type="file" id="importFileInput" accept=".json" style="display: none;">
+
+    <footer>
+        <p>Version 2.2.0 | Shortcuts: Ctrl+Shift+S, Ctrl+Shift+W</p>
+    </footer>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
