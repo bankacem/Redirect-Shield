@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     chrome.storage.local.get(['settings_password'], (data) => {
         if (data.settings_password) {
-            setupPasswordBtn.textContent = 'Change/Remove Lock';
+            setupPasswordBtn.textContent = chrome.i18n.getMessage("changeRemoveLock");
         }
     });
 
@@ -94,15 +94,15 @@ document.addEventListener('DOMContentLoaded', () => {
     function setupPassword() {
         chrome.storage.local.get(['settings_password', 'password_salt'], async (data) => {
             if (data.settings_password) {
-                const remove = confirm('Remove password protection?');
+                const remove = confirm(chrome.i18n.getMessage("removePasswordConfirmation"));
                 if (remove) {
                     chrome.storage.local.remove(['settings_password', 'password_salt'], () => {
-                        setupPasswordBtn.textContent = 'Setup Lock';
-                        alert('Password protection removed');
+                        setupPasswordBtn.textContent = chrome.i18n.getMessage("setupLockBtn");
+                        alert(chrome.i18n.getMessage("passwordRemoved"));
                     });
                 }
             } else {
-                const password = prompt('Enter a password to lock settings:');
+                const password = prompt(chrome.i18n.getMessage("enterPasswordPrompt"));
                 if (password && password.length >= 4) {
                     const salt = generateSalt();
                     const hashed = await hashPassword(password, salt);
@@ -110,11 +110,11 @@ document.addEventListener('DOMContentLoaded', () => {
                         settings_password: hashed,
                         password_salt: salt
                     }, () => {
-                        setupPasswordBtn.textContent = 'Change/Remove Lock';
-                        alert('Password protection enabled');
+                        setupPasswordBtn.textContent = chrome.i18n.getMessage("changeRemoveLock");
+                        alert(chrome.i18n.getMessage("passwordEnabled"));
                     });
                 } else if (password) {
-                    alert('Password must be at least 4 characters');
+                    alert(chrome.i18n.getMessage("passwordLengthError"));
                 }
             }
         });
@@ -123,13 +123,13 @@ document.addEventListener('DOMContentLoaded', () => {
     async function checkPasswordAndExecute(callback) {
         chrome.storage.local.get(['settings_password', 'password_salt'], async (data) => {
             if (data.settings_password) {
-                const password = prompt('Enter password to modify settings:');
+                const password = prompt(chrome.i18n.getMessage("enterPasswordToModify"));
                 if (password) {
                     const hashed = await hashPassword(password, data.password_salt);
                     if (hashed === data.settings_password) {
                         callback();
                     } else {
-                        alert('Incorrect password!');
+                        alert(chrome.i18n.getMessage("incorrectPassword"));
                     }
                 }
             } else {
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     clearLogsBtn.addEventListener('click', () => {
-        if (confirm('Clear activity log?')) {
+        if (confirm(chrome.i18n.getMessage("clearLogConfirmation"))) {
             chrome.storage.local.set({ activity_log: [] }, () => {
                 loadSettings();
             });
@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Reset ---
     resetAllBtn.addEventListener('click', () => {
-        if (confirm('Are you sure you want to reset all settings and lists?')) {
+        if (confirm(chrome.i18n.getMessage("factoryResetConfirmation"))) {
             chrome.storage.local.clear(() => {
                 chrome.runtime.reload(); // Reload extension to reset everything
             });

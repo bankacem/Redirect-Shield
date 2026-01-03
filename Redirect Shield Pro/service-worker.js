@@ -28,7 +28,7 @@ chrome.runtime.onInstalled.addListener(async () => {
         // Create Context Menu
         chrome.contextMenus.create({
             id: "whitelist_domain",
-            title: "Redirect Shield Pro: Whitelist this site 🛡️",
+            title: chrome.i18n.getMessage("contextMenuTitle"),
             contexts: ["page", "frame"]
         });
 
@@ -333,16 +333,16 @@ chrome.storage.onChanged.addListener((changes, namespace) => {
                         chrome.notifications.create({
                             type: 'basic',
                             iconUrl: 'icons/icon48.png',
-                            title: '🛡️ Redirect Blocked',
-                            message: `Blocked redirect to: ${domain}`,
+                            title: '🛡️ ' + chrome.i18n.getMessage("redirectBlocked"),
+                            message: chrome.i18n.getMessage("blockedRedirectTo", [domain]),
                             priority: 2
                         });
                     } catch (e) {
                         chrome.notifications.create({
                             type: 'basic',
                             iconUrl: 'icons/icon48.png',
-                            title: '🛡️ Redirect Blocked',
-                            message: 'Blocked a redirect attempt',
+                            title: '🛡️ ' + chrome.i18n.getMessage("redirectBlocked"),
+                            message: chrome.i18n.getMessage("blockedRedirectAttempt"),
                             priority: 2
                         });
                     }
@@ -443,8 +443,8 @@ chrome.commands.onCommand.addListener(async (command) => {
             chrome.notifications.create({
                 type: 'basic',
                 iconUrl: 'icons/icon48.png',
-                title: 'Redirect Shield',
-                message: `Protection ${newState ? 'Enabled' : 'Disabled'}`,
+                title: chrome.i18n.getMessage("appTitle"),
+                message: newState ? chrome.i18n.getMessage("protectionEnabled") : chrome.i18n.getMessage("protectionDisabled"),
                 priority: 1
             });
         }
@@ -468,8 +468,8 @@ chrome.commands.onCommand.addListener(async (command) => {
                         chrome.notifications.create({
                             type: 'basic',
                             iconUrl: 'icons/icon48.png',
-                            title: 'Whitelist Updated',
-                            message: `${domain} added to whitelist`,
+                            title: chrome.i18n.getMessage("whitelistUpdated"),
+                            message: chrome.i18n.getMessage("domainAddedToWhitelist", [domain]),
                             priority: 1
                         });
                     }

@@ -1,0 +1,390 @@
+{
+  "appName": {
+    "message": "Redirect Shield: Stop Auto-Redirects & Popups",
+    "description": "The name of the extension."
+  },
+  "appDesc": {
+    "message": "Block unwanted redirects, strip tracking parameters from URLs, and stop tracking attempts. Secure and clean browsing experience.",
+    "description": "The description of the extension."
+  },
+  "appTitle": {
+    "message": "Redirect Shield",
+    "description": "The title of the extension's browser action."
+  },
+  "toggleShield": {
+    "message": "Toggle Redirect Shield Protection",
+    "description": "The description for the toggle shield command."
+  },
+  "whitelistCurrent": {
+    "message": "Whitelist Current Site",
+    "description": "The description for the whitelist current site command."
+  },
+  "dashboardTab": {
+    "message": "Dashboard",
+    "description": "The text for the Dashboard tab in the popup."
+  },
+  "whitelistTab": {
+    "message": "Whitelist",
+    "description": "The text for the Whitelist tab in the popup."
+  },
+  "protectionStatus": {
+    "message": "Protection Status",
+    "description": "The header for the protection status card."
+  },
+  "statusLoading": {
+    "message": "Loading...",
+    "description": "The initial status message."
+  },
+  "threatsBlocked": {
+    "message": "Threats Blocked",
+    "description": "The header for the threats blocked card."
+  },
+  "resetCounter": {
+    "message": "Reset Counter",
+    "description": "The text for the reset stats button."
+  },
+  "strictMode": {
+    "message": "Strict Mode",
+    "description": "The header for the strict mode card."
+  },
+  "strictModeDescription": {
+    "message": "Block ALL third-party content on current site",
+    "description": "The description for strict mode."
+  },
+  "quickActions": {
+    "message": "Quick Actions",
+    "description": "The header for the quick actions card."
+  },
+  "viewAnalytics": {
+    "message": "View Analytics",
+    "description": "The text for the view analytics button."
+  },
+  "exportSettings": {
+    "message": "Export Settings",
+    "description": "The text for the export settings button."
+  },
+  "importSettings": {
+    "message": "Import Settings",
+    "description": "The text for the import settings button."
+  },
+  "advancedSettings": {
+    "message": "Advanced Settings",
+    "description": "The text for the advanced settings button."
+  },
+  "addButton": {
+    "message": "Add",
+    "description": "The text for the add whitelist button."
+  },
+  "noWhitelistedDomains": {
+    "message": "No whitelisted domains",
+    "description": "The text for the empty whitelist state."
+  },
+  "version": {
+    "message": "Version",
+    "description": "The text for the version number in the footer."
+  },
+  "shortcuts": {
+    "message": "Shortcuts",
+    "description": "The text for the shortcuts in the footer."
+  },
+  "optionsTitle": {
+    "message": "Redirect Shield Settings",
+    "description": "The title of the options page."
+  },
+  "generalNav": {
+    "message": "General",
+    "description": "Navigation button for General settings."
+  },
+  "whitelistNav": {
+    "message": "Whitelist (Allowed)",
+    "description": "Navigation button for Whitelist settings."
+  },
+  "blacklistNav": {
+    "message": "Blacklist (Blocked)",
+    "description": "Navigation button for Blacklist settings."
+  },
+  "logsNav": {
+    "message": "Activity Log",
+    "description": "Navigation button for the Activity Log."
+  },
+  "aboutNav": {
+    "message": "About",
+    "description": "Navigation button for the About page."
+  },
+  "generalSettingsTitle": {
+    "message": "General Settings",
+    "description": "Title for the General Settings section."
+  },
+  "enableProtectionTitle": {
+    "message": "Enable Protection",
+    "description": "Title for the 'Enable Protection' setting."
+  },
+  "enableProtectionDesc": {
+    "message": "Turn all protection features on or off.",
+    "description": "Description for the 'Enable Protection' setting."
+  },
+  "showCounterTitle": {
+    "message": "Show Block Counter",
+    "description": "Title for the 'Show Block Counter' setting."
+  },
+  "showCounterDesc": {
+    "message": "Display the number of blocked threats on the extension icon.",
+    "description": "Description for the 'Show Block Counter' setting."
+  },
+  "lockSettingsTitle": {
+    "message": "Lock Settings",
+    "description": "Title for the 'Lock Settings' feature."
+  },
+  "lockSettingsDesc": {
+    "message": "Require password to modify whitelist/blacklist.",
+    "description": "Description for the 'Lock Settings' feature."
+  },
+  "setupLockBtn": {
+    "message": "Setup Lock",
+    "description": "Button text to set up the settings lock."
+  },
+  "whitelistTitle": {
+    "message": "Whitelist",
+    "description": "Title for the Whitelist section."
+  },
+  "whitelistDesc": {
+    "message": "Websites in this list will never be scanned or blocked.",
+    "description": "Description for the Whitelist section."
+  },
+  "blacklistTitle": {
+    "message": "Blacklist (Custom Block)",
+    "description": "Title for the Blacklist section."
+  },
+  "blacklistDesc": {
+    "message": "Manually add websites you want to block completely.",
+    "description": "Description for the Blacklist section."
+  },
+  "blockBtn": {
+    "message": "Block",
+    "description": "Button text to add a domain to the blacklist."
+  },
+  "noBlacklistedDomains": {
+    "message": "No manually blocked domains",
+    "description": "Empty state text for the blacklist."
+  },
+  "activityLogTitle": {
+    "message": "Activity Log",
+    "description": "Title for the Activity Log section."
+  },
+  "clearLogsBtn": {
+    "message": "Clear Logs",
+    "description": "Button text to clear the activity log."
+  },
+  "activityLogDesc": {
+    "message": "Recent blocked threats and redirects.",
+    "description": "Description for the Activity Log section."
+  },
+  "logTime": {
+    "message": "Time",
+    "description": "Table header for the log timestamp."
+  },
+  "logType": {
+    "message": "Type",
+    "description": "Table header for the log entry type."
+  },
+  "logDetails": {
+    "message": "Details",
+    "description": "Table header for the log entry details."
+  },
+  "logsEmpty": {
+    "message": "No activity recorded yet",
+    "description": "Empty state text for the activity log."
+  },
+  "aboutTitle": {
+    "message": "About",
+    "description": "Title for the About section."
+  },
+  "aboutDesc": {
+    "message": "Developed to protect your privacy and prevent unwanted redirects.",
+    "description": "Description in the About section."
+  },
+  "factoryResetBtn": {
+    "message": "Factory Reset",
+    "description": "Button text for the factory reset option."
+  },
+  "analyticsTitle": {
+    "message": "Analytics Dashboard | Redirect Shield",
+    "description": "The title of the analytics page."
+  },
+  "securityInsightsTitle": {
+    "message": "Security Insights",
+    "description": "Main title for the analytics dashboard."
+  },
+  "closeDashboardBtn": {
+    "message": "Close Dashboard",
+    "description": "Button text to close the analytics dashboard."
+  },
+  "totalBlockedLabel": {
+    "message": "Total Threats Blocked",
+    "description": "Label for the 'Total Blocked' statistic."
+  },
+  "blockedTodayLabel": {
+    "message": "Blocked Today",
+    "description": "Label for the 'Blocked Today' statistic."
+  },
+  "dailyAverageLabel": {
+    "message": "Daily Average",
+    "description": "Label for the 'Daily Average' statistic."
+  },
+  "secondsSavedLabel": {
+    "message": "Seconds Saved",
+    "description": "Label for the 'Time Saved' statistic, assuming each redirect costs time."
+  },
+  "protectionTrendTitle": {
+    "message": "Protection Trend (Last 7 Days)",
+    "description": "Title for the protection trend chart."
+  },
+  "topSourcesTitle": {
+    "message": "Top Intercepted Sources",
+    "description": "Title for the top intercepted domains list."
+  },
+  "analyzingDomains": {
+    "message": "Analyzing domains...",
+    "description": "Placeholder text while top domains are being calculated."
+  },
+  "realtimeLogTitle": {
+    "message": "Real-time Activity Log",
+    "description": "Title for the real-time activity log section."
+  },
+  "searchPlaceholder": {
+    "message": "Search suspicious URLs...",
+    "description": "Placeholder text for the log search input."
+  },
+  "clearHistoryBtn": {
+    "message": "Clear History",
+    "description": "Button text to clear the activity log history."
+  },
+  "noActivity": {
+    "message": "No activity detected yet.",
+    "description": "Empty state message for the activity log."
+  },
+  "contextMenuTitle": {
+    "message": "Redirect Shield Pro: Whitelist this site 🛡️",
+    "description": "The text for the right-click context menu item."
+  },
+  "protectionEnabled": {
+    "message": "Protection Enabled",
+    "description": "Notification message when protection is enabled."
+  },
+  "protectionDisabled": {
+    "message": "Protection Disabled",
+    "description": "Notification message when protection is disabled."
+  },
+  "whitelistUpdated": {
+    "message": "Whitelist Updated",
+    "description": "Notification title when the whitelist is updated."
+  },
+  "domainAddedToWhitelist": {
+    "message": "$domain$ added to whitelist",
+    "description": "Notification message when a domain is added to the whitelist.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "redirectBlocked": {
+    "message": "Redirect Blocked",
+    "description": "Notification title when a redirect is blocked."
+  },
+  "blockedRedirectTo": {
+    "message": "Blocked redirect to: $domain$",
+    "description": "Notification message when a redirect to a specific domain is blocked.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "malicious.com"
+      }
+    }
+  },
+  "blockedRedirectAttempt": {
+    "message": "Blocked a redirect attempt",
+    "description": "Generic notification message for a blocked redirect when the URL is unknown."
+  },
+  "updateError": {
+    "message": "Update Error!",
+    "description": "Error message shown in the popup if a setting fails to update."
+  },
+  "protectionActive": {
+    "message": "Protection Active",
+    "description": "Status message when protection is enabled."
+  },
+  "protectionDisabledJs": {
+    "message": "Protection Disabled",
+    "description": "Status message when protection is disabled (JavaScript)."
+  },
+  "resetConfirmation": {
+    "message": "Are you sure you want to reset the blocked counter?",
+    "description": "Confirmation message before resetting the stats."
+  },
+  "invalidDomain": {
+    "message": "Please enter a valid domain",
+    "description": "Error message for an invalid domain format."
+  },
+  "removeButtonTitle": {
+    "message": "Remove",
+    "description": "Tooltip title for the delete button in the whitelist."
+  },
+  "toggleStrictModeError": {
+    "message": "Failed to toggle Strict Mode",
+    "description": "Error message if toggling strict mode fails."
+  },
+  "settingsRestored": {
+    "message": "Settings restored!",
+    "description": "Success message after importing settings."
+  },
+  "importError": {
+    "message": "Import Error",
+    "description": "Error message if importing settings fails."
+  },
+  "invalidFileFormat": {
+    "message": "Invalid file format",
+    "description": "Error message for an invalid import file."
+  },
+  "changeRemoveLock": {
+    "message": "Change/Remove Lock",
+    "description": "Button text when a password is set."
+  },
+  "removePasswordConfirmation": {
+    "message": "Remove password protection?",
+    "description": "Confirmation message before removing the password."
+  },
+  "passwordRemoved": {
+    "message": "Password protection removed",
+    "description": "Success message when the password is removed."
+  },
+  "enterPasswordPrompt": {
+    "message": "Enter a password to lock settings:",
+    "description": "Prompt for setting a new password."
+  },
+  "passwordEnabled": {
+    "message": "Password protection enabled",
+    "description": "Success message when a password is set."
+  },
+  "passwordLengthError": {
+    "message": "Password must be at least 4 characters",
+    "description": "Error message for a short password."
+  },
+  "enterPasswordToModify": {
+    "message": "Enter password to modify settings:",
+    "description": "Prompt for entering the password to make changes."
+  },
+  "incorrectPassword": {
+    "message": "Incorrect password!",
+    "description": "Error message for an incorrect password."
+  },
+  "clearLogConfirmation": {
+    "message": "Clear activity log?",
+    "description": "Confirmation message before clearing the log."
+  },
+  "factoryResetConfirmation": {
+    "message": "Are you sure you want to reset all settings and lists?",
+    "description": "Confirmation message before a factory reset."
+  }
+}

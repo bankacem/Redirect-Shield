@@ -57,18 +57,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 updateStatusUI(response.isEnabled);
             } else {
                 toggle.checked = !isEnabled;
-                statusMessage.textContent = "Update Error!";
+                statusMessage.textContent = chrome.i18n.getMessage("updateError");
             }
         });
     });
 
     function updateStatusUI(isEnabled) {
         if (isEnabled) {
-            statusMessage.textContent = "Protection Active";
+            statusMessage.textContent = chrome.i18n.getMessage("protectionActive");
             statusMessage.style.color = "var(--success)";
             statusIndicator.classList.add('active');
         } else {
-            statusMessage.textContent = "Protection Disabled";
+            statusMessage.textContent = chrome.i18n.getMessage("protectionDisabledJs");
             statusMessage.style.color = "var(--text-dim)";
             statusIndicator.classList.remove('active');
         }
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Stats Logic ---
     resetStatsBtn.addEventListener('click', () => {
-        if (confirm('Are you sure you want to reset the blocked counter?')) {
+        if (confirm(chrome.i18n.getMessage("resetConfirmation"))) {
             chrome.storage.local.set({ blocked_count: 0, activity_log: [], stats_breakdown: { redirects: 0, trackers: 0, ads: 0, scripts: 0 } }, () => {
                 blockedCountEl.textContent = '0';
                 chrome.action.setBadgeText({ text: "" });
@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const domain = whitelistInput.value.trim().toLowerCase();
         if (domain) {
             if (!domain.includes('.') || domain.includes(' ')) {
-                showToast('Please enter a valid domain');
+                showToast(chrome.i18n.getMessage("invalidDomain"));
                 return;
             }
 
@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
             li.className = 'whitelist-item';
             li.innerHTML = `
                 <span>${domain}</span>
-                <span class="delete-btn" data-domain="${domain}" title="Remove">✕</span>
+                <span class="delete-btn" data-domain="${domain}" title="${chrome.i18n.getMessage("removeButtonTitle")}">✕</span>
             `;
             whitelistList.appendChild(li);
         });
@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
         chrome.runtime.sendMessage({ action: "toggle_strict_mode", isEnabled: isEnabled }, (response) => {
             if (!response || !response.success) {
                 strictModeToggle.checked = !isEnabled;
-                showToast('Failed to toggle Strict Mode');
+                showToast(chrome.i18n.getMessage("toggleStrictModeError"));
             }
         });
     });
@@ -203,14 +203,14 @@ document.addEventListener('DOMContentLoaded', () => {
                     const importData = JSON.parse(event.target.result);
                     chrome.runtime.sendMessage({ action: "import_settings", data: importData }, (response) => {
                         if (response && response.success) {
-                            showToast('Settings restored!');
+                            showToast(chrome.i18n.getMessage("settingsRestored"));
                             setTimeout(() => location.reload(), 1000);
                         } else {
-                            showToast('Import Error');
+                            showToast(chrome.i18n.getMessage("importError"));
                         }
                     });
                 } catch (error) {
-                    showToast('Invalid file format');
+                    showToast(chrome.i18n.getMessage("invalidFileFormat"));
                 }
             };
             reader.readAsText(file);

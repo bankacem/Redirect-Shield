@@ -1,0 +1,390 @@
+{
+  "appName": {
+    "message": "Redirect Shield : Bloquez les redirections et les popups",
+    "description": "Le nom de l'extension."
+  },
+  "appDesc": {
+    "message": "Bloquez les redirections indésirables, supprimez les paramètres de suivi des URL et arrêtez les tentatives de suivi. Une expérience de navigation sécurisée et propre.",
+    "description": "La description de l'extension."
+  },
+  "appTitle": {
+    "message": "Redirect Shield",
+    "description": "Le titre de l'action du navigateur de l'extension."
+  },
+  "toggleShield": {
+    "message": "Activer/Désactiver la protection Redirect Shield",
+    "description": "La description de la commande pour activer/désactiver la protection."
+  },
+  "whitelistCurrent": {
+    "message": "Mettre le site actuel sur liste blanche",
+    "description": "La description de la commande pour mettre le site actuel sur liste blanche."
+  },
+  "dashboardTab": {
+    "message": "Tableau de bord",
+    "description": "Le texte de l'onglet Tableau de bord dans la popup."
+  },
+  "whitelistTab": {
+    "message": "Liste blanche",
+    "description": "Le texte de l'onglet Liste blanche dans la popup."
+  },
+  "protectionStatus": {
+    "message": "État de la protection",
+    "description": "L'en-tête de la carte d'état de la protection."
+  },
+  "statusLoading": {
+    "message": "Chargement...",
+    "description": "Le message d'état initial."
+  },
+  "threatsBlocked": {
+    "message": "Menaces bloquées",
+    "description": "L'en-tête de la carte des menaces bloquées."
+  },
+  "resetCounter": {
+    "message": "Réinitialiser le compteur",
+    "description": "Le texte du bouton de réinitialisation des statistiques."
+  },
+  "strictMode": {
+    "message": "Mode strict",
+    "description": "L'en-tête de la carte du mode strict."
+  },
+  "strictModeDescription": {
+    "message": "Bloquer TOUT le contenu tiers sur le site actuel",
+    "description": "La description du mode strict."
+  },
+  "quickActions": {
+    "message": "Actions rapides",
+    "description": "L'en-tête de la carte des actions rapides."
+  },
+  "viewAnalytics": {
+    "message": "Voir les statistiques",
+    "description": "Le texte du bouton pour voir les statistiques."
+  },
+  "exportSettings": {
+    "message": "Exporter les paramètres",
+    "description": "Le texte du bouton pour exporter les paramètres."
+  },
+  "importSettings": {
+    "message": "Importer les paramètres",
+    "description": "Le texte du bouton pour importer les paramètres."
+  },
+  "advancedSettings": {
+    "message": "Paramètres avancés",
+    "description": "Le texte du bouton des paramètres avancés."
+  },
+  "addButton": {
+    "message": "Ajouter",
+    "description": "Le texte du bouton pour ajouter à la liste blanche."
+  },
+  "noWhitelistedDomains": {
+    "message": "Aucun domaine sur liste blanche",
+    "description": "Le texte de l'état vide de la liste blanche."
+  },
+  "version": {
+    "message": "Version",
+    "description": "Le texte du numéro de version dans le pied de page."
+  },
+  "shortcuts": {
+    "message": "Raccourcis",
+    "description": "Le texte des raccourcis dans le pied de page."
+  },
+  "optionsTitle": {
+    "message": "Paramètres de Redirect Shield",
+    "description": "Le titre de la page des options."
+  },
+  "generalNav": {
+    "message": "Général",
+    "description": "Bouton de navigation pour les paramètres généraux."
+  },
+  "whitelistNav": {
+    "message": "Liste blanche (Autorisé)",
+    "description": "Bouton de navigation pour les paramètres de la liste blanche."
+  },
+  "blacklistNav": {
+    "message": "Liste noire (Bloqué)",
+    "description": "Bouton de navigation pour les paramètres de la liste noire."
+  },
+  "logsNav": {
+    "message": "Journal d'activité",
+    "description": "Bouton de navigation pour le journal d'activité."
+  },
+  "aboutNav": {
+    "message": "À propos",
+    "description": "Bouton de navigation pour la page À propos."
+  },
+  "generalSettingsTitle": {
+    "message": "Paramètres généraux",
+    "description": "Titre de la section des paramètres généraux."
+  },
+  "enableProtectionTitle": {
+    "message": "Activer la protection",
+    "description": "Titre du paramètre 'Activer la protection'."
+  },
+  "enableProtectionDesc": {
+    "message": "Activer ou désactiver toutes les fonctionnalités de protection.",
+    "description": "Description du paramètre 'Activer la protection'."
+  },
+  "showCounterTitle": {
+    "message": "Afficher le compteur de blocage",
+    "description": "Titre du paramètre 'Afficher le compteur de blocage'."
+  },
+  "showCounterDesc": {
+    "message": "Afficher le nombre de menaces bloquées sur l'icône de l'extension.",
+    "description": "Description du paramètre 'Afficher le compteur de blocage'."
+  },
+  "lockSettingsTitle": {
+    "message": "Verrouiller les paramètres",
+    "description": "Titre de la fonctionnalité 'Verrouiller les paramètres'."
+  },
+  "lockSettingsDesc": {
+    "message": "Exiger un mot de passe pour modifier la liste blanche/noire.",
+    "description": "Description de la fonctionnalité 'Verrouiller les paramètres'."
+  },
+  "setupLockBtn": {
+    "message": "Configurer le verrouillage",
+    "description": "Texte du bouton pour configurer le verrouillage des paramètres."
+  },
+  "whitelistTitle": {
+    "message": "Liste blanche",
+    "description": "Titre de la section de la liste blanche."
+  },
+  "whitelistDesc": {
+    "message": "Les sites Web de cette liste ne seront jamais analysés ni bloqués.",
+    "description": "Description de la section de la liste blanche."
+  },
+  "blacklistTitle": {
+    "message": "Liste noire (Blocage personnalisé)",
+    "description": "Titre de la section de la liste noire."
+  },
+  "blacklistDesc": {
+    "message": "Ajoutez manuellement les sites Web que vous souhaitez bloquer complètement.",
+    "description": "Description de la section de la liste noire."
+  },
+  "blockBtn": {
+    "message": "Bloquer",
+    "description": "Texte du bouton pour ajouter un domaine à la liste noire."
+  },
+  "noBlacklistedDomains": {
+    "message": "Aucun domaine bloqué manuellement",
+    "description": "Texte d'état vide pour la liste noire."
+  },
+  "activityLogTitle": {
+    "message": "Journal d'activité",
+    "description": "Titre de la section du journal d'activité."
+  },
+  "clearLogsBtn": {
+    "message": "Effacer les journaux",
+    "description": "Texte du bouton pour effacer le journal d'activité."
+  },
+  "activityLogDesc": {
+    "message": "Menaces et redirections récentes bloquées.",
+    "description": "Description de la section du journal d'activité."
+  },
+  "logTime": {
+    "message": "Heure",
+    "description": "En-tête de tableau pour l'horodatage du journal."
+  },
+  "logType": {
+    "message": "Type",
+    "description": "En-tête de tableau pour le type d'entrée de journal."
+  },
+  "logDetails": {
+    "message": "Détails",
+    "description": "En-tête de tableau pour les détails de l'entrée de journal."
+  },
+  "logsEmpty": {
+    "message": "Aucune activité enregistrée pour le moment",
+    "description": "Texte d'état vide pour le journal d'activité."
+  },
+  "aboutTitle": {
+    "message": "À propos",
+    "description": "Titre de la section À propos."
+  },
+  "aboutDesc": {
+    "message": "Développé pour protéger votre vie privée et empêcher les redirections indésirables.",
+    "description": "Description dans la section À propos."
+  },
+  "factoryResetBtn": {
+    "message": "Réinitialisation d'usine",
+    "description": "Texte du bouton pour l'option de réinitialisation d'usine."
+  },
+  "analyticsTitle": {
+    "message": "Tableau de bord d'analyse | Redirect Shield",
+    "description": "Le titre de la page d'analyse."
+  },
+  "securityInsightsTitle": {
+    "message": "Aperçus de sécurité",
+    "description": "Titre principal du tableau de bord d'analyse."
+  },
+  "closeDashboardBtn": {
+    "message": "Fermer le tableau de bord",
+    "description": "Texte du bouton pour fermer le tableau de bord d'analyse."
+  },
+  "totalBlockedLabel": {
+    "message": "Total des menaces bloquées",
+    "description": "Étiquette pour la statistique 'Total bloqué'."
+  },
+  "blockedTodayLabel": {
+    "message": "Bloqué aujourd'hui",
+    "description": "Étiquette pour la statistique 'Bloqué aujourd'hui'."
+  },
+  "dailyAverageLabel": {
+    "message": "Moyenne quotidienne",
+    "description": "Étiquette pour la statistique 'Moyenne quotidienne'."
+  },
+  "secondsSavedLabel": {
+    "message": "Secondes économisées",
+    "description": "Étiquette pour la statistique 'Temps économisé', en supposant que chaque redirection coûte du temps."
+  },
+  "protectionTrendTitle": {
+    "message": "Tendance de la protection (7 derniers jours)",
+    "description": "Titre du graphique de tendance de la protection."
+  },
+  "topSourcesTitle": {
+    "message": "Principales sources interceptées",
+    "description": "Titre de la liste des principaux domaines interceptés."
+  },
+  "analyzingDomains": {
+    "message": "Analyse des domaines...",
+    "description": "Texte de remplacement pendant le calcul des principaux domaines."
+  },
+  "realtimeLogTitle": {
+    "message": "Journal d'activité en temps réel",
+    "description": "Titre de la section du journal d'activité en temps réel."
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher des URL suspectes...",
+    "description": "Texte de remplacement pour le champ de recherche du journal."
+  },
+  "clearHistoryBtn": {
+    "message": "Effacer l'historique",
+    "description": "Texte du bouton pour effacer l'historique du journal d'activité."
+  },
+  "noActivity": {
+    "message": "Aucune activité détectée pour le moment.",
+    "description": "Message d'état vide pour le journal d'activité."
+  },
+  "contextMenuTitle": {
+    "message": "Redirect Shield Pro : Mettre ce site sur liste blanche 🛡️",
+    "description": "Le texte de l'élément du menu contextuel du clic droit."
+  },
+  "protectionEnabled": {
+    "message": "Protection activée",
+    "description": "Message de notification lorsque la protection est activée."
+  },
+  "protectionDisabled": {
+    "message": "Protection désactivée",
+    "description": "Message de notification lorsque la protection est désactivée."
+  },
+  "whitelistUpdated": {
+    "message": "Liste blanche mise à jour",
+    "description": "Titre de la notification lorsque la liste blanche est mise à jour."
+  },
+  "domainAddedToWhitelist": {
+    "message": "$domain$ ajouté à la liste blanche",
+    "description": "Message de notification lorsqu'un domaine est ajouté à la liste blanche.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "redirectBlocked": {
+    "message": "Redirection bloquée",
+    "description": "Titre de la notification lorsqu'une redirection est bloquée."
+  },
+  "blockedRedirectTo": {
+    "message": "Redirection bloquée vers : $domain$",
+    "description": "Message de notification lorsqu'une redirection vers un domaine spécifique est bloquée.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "malicious.com"
+      }
+    }
+  },
+  "blockedRedirectAttempt": {
+    "message": "Tentative de redirection bloquée",
+    "description": "Message de notification générique pour une redirection bloquée lorsque l'URL est inconnue."
+  },
+  "updateError": {
+    "message": "Erreur de mise à jour !",
+    "description": "Message d'erreur affiché dans la popup si un paramètre ne parvient pas à se mettre à jour."
+  },
+  "protectionActive": {
+    "message": "Protection active",
+    "description": "Message d'état lorsque la protection est activée."
+  },
+  "protectionDisabledJs": {
+    "message": "Protection désactivée",
+    "description": "Message d'état lorsque la protection est désactivée (JavaScript)."
+  },
+  "resetConfirmation": {
+    "message": "Êtes-vous sûr de vouloir réinitialiser le compteur de blocage ?",
+    "description": "Message de confirmation avant de réinitialiser les statistiques."
+  },
+  "invalidDomain": {
+    "message": "Veuillez entrer un nom de domaine valide",
+    "description": "Message d'erreur pour un format de domaine non valide."
+  },
+  "removeButtonTitle": {
+    "message": "Supprimer",
+    "description": "Titre de l'infobulle pour le bouton de suppression dans la liste blanche."
+  },
+  "toggleStrictModeError": {
+    "message": "Échec de l'activation/désactivation du mode strict",
+    "description": "Message d'erreur si l'activation/désactivation du mode strict échoue."
+  },
+  "settingsRestored": {
+    "message": "Paramètres restaurés !",
+    "description": "Message de réussite après l'importation des paramètres."
+  },
+  "importError": {
+    "message": "Erreur d'importation",
+    "description": "Message d'erreur si l'importation des paramètres échoue."
+  },
+  "invalidFileFormat": {
+    "message": "Format de fichier non valide",
+    "description": "Message d'erreur pour un fichier d'importation non valide."
+  },
+  "changeRemoveLock": {
+    "message": "Modifier/Supprimer le verrouillage",
+    "description": "Texte du bouton lorsqu'un mot de passe est défini."
+  },
+  "removePasswordConfirmation": {
+    "message": "Supprimer la protection par mot de passe ?",
+    "description": "Message de confirmation avant de supprimer le mot de passe."
+  },
+  "passwordRemoved": {
+    "message": "Protection par mot de passe supprimée",
+    "description": "Message de réussite lorsque le mot de passe est supprimé."
+  },
+  "enterPasswordPrompt": {
+    "message": "Entrez un mot de passe pour verrouiller les paramètres :",
+    "description": "Invite pour définir un nouveau mot de passe."
+  },
+  "passwordEnabled": {
+    "message": "Protection par mot de passe activée",
+    "description": "Message de réussite lorsqu'un mot de passe est défini."
+  },
+  "passwordLengthError": {
+    "message": "Le mot de passe doit comporter au moins 4 caractères",
+    "description": "Message d'erreur pour un mot de passe trop court."
+  },
+  "enterPasswordToModify": {
+    "message": "Entrez le mot de passe pour modifier les paramètres :",
+    "description": "Invite pour entrer le mot de passe pour apporter des modifications."
+  },
+  "incorrectPassword": {
+    "message": "Mot de passe incorrect !",
+    "description": "Message d'erreur pour un mot de passe incorrect."
+  },
+  "clearLogConfirmation": {
+    "message": "Effacer le journal d'activité ?",
+    "description": "Message de confirmation avant d'effacer le journal."
+  },
+  "factoryResetConfirmation": {
+    "message": "Êtes-vous sûr de vouloir réinitialiser tous les paramètres et listes ?",
+    "description": "Message de confirmation avant une réinitialisation d'usine."
+  }
+}

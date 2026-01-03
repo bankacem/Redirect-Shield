@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Redirect Shield: Stop Auto-Redirects & Popups",
+  "default_locale": "en",
+  "name": "__MSG_appName__",
   "version": "2.2.1",
-  "description": "Block unwanted redirects, strip tracking parameters from URLs, and stop tracking attempts. Secure and clean browsing experience.",
+  "description": "__MSG_appDesc__",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -13,7 +14,10 @@
     "default_icon": {
       "16": "icons/icon16.png"
     },
-    "default_title": "Redirect Shield"
+    "default_title": "__MSG_appTitle__"
+  },
+  "browser_action": {
+    "open_in_tab": true
   },
   "options_ui": {
     "page": "options/options.html",
@@ -35,14 +39,14 @@
         "default": "Ctrl+Shift+S",
         "mac": "Command+Shift+S"
       },
-      "description": "Toggle Redirect Shield Protection"
+      "description": "__MSG_toggleShield__"
     },
     "whitelist-current": {
       "suggested_key": {
         "default": "Ctrl+Shift+W",
         "mac": "Command+Shift+W"
       },
-      "description": "Whitelist Current Site"
+      "description": "__MSG_whitelistCurrent__"
     }
   },
   "declarative_net_request": {

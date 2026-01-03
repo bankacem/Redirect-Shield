@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirect Shield Settings</title>
+    <title>__MSG_optionsTitle__</title>
     <link rel="stylesheet" href="options.css">
 </head>
 
@@ -12,26 +12,26 @@
     <div class="sidebar">
         <div class="logo">
             <span class="icon">🛡️</span>
-            <h1>Redirect Shield</h1>
+            <h1>__MSG_appTitle__</h1>
         </div>
         <nav>
-            <button class="nav-btn active" data-tab="general">General</button>
-            <button class="nav-btn" data-tab="whitelist">Whitelist (Allowed)</button>
-            <button class="nav-btn" data-tab="blacklist">Blacklist (Blocked)</button>
-            <button class="nav-btn" data-tab="logs">Activity Log</button>
-            <button class="nav-btn" data-tab="about">About</button>
+            <button class="nav-btn active" data-tab="general">__MSG_generalNav__</button>
+            <button class="nav-btn" data-tab="whitelist">__MSG_whitelistNav__</button>
+            <button class="nav-btn" data-tab="blacklist">__MSG_blacklistNav__</button>
+            <button class="nav-btn" data-tab="logs">__MSG_logsNav__</button>
+            <button class="nav-btn" data-tab="about">__MSG_aboutNav__</button>
         </nav>
     </div>
 
     <main class="content">
         <!-- General Settings -->
         <section id="general" class="tab-content active">
-            <h2>General Settings</h2>
+            <h2>__MSG_generalSettingsTitle__</h2>
             <div class="card">
                 <div class="setting-item">
                     <div class="setting-info">
-                        <h3>Enable Protection</h3>
-                        <p>Turn all protection features on or off.</p>
+                        <h3>__MSG_enableProtectionTitle__</h3>
+                        <p>__MSG_enableProtectionDesc__</p>
                     </div>
                     <label class="switch">
                         <input type="checkbox" id="masterToggle">
@@ -40,8 +40,8 @@
                 </div>
                 <div class="setting-item">
                     <div class="setting-info">
-                        <h3>Show Block Counter</h3>
-                        <p>Display the number of blocked threats on the extension icon.</p>
+                        <h3>__MSG_showCounterTitle__</h3>
+                        <p>__MSG_showCounterDesc__</p>
                     </div>
                     <label class="switch">
                         <input type="checkbox" id="badgeToggle">
@@ -50,77 +50,77 @@
                 </div>
                 <div class="setting-item">
                     <div class="setting-info">
-                        <h3>🔒 Lock Settings</h3>
-                        <p>Require password to modify whitelist/blacklist.</p>
+                        <h3>🔒 __MSG_lockSettingsTitle__</h3>
+                        <p>__MSG_lockSettingsDesc__</p>
                     </div>
-                    <button id="setupPasswordBtn" class="btn-primary">Setup Lock</button>
+                    <button id="setupPasswordBtn" class="btn-primary">__MSG_setupLockBtn__</button>
                 </div>
             </div>
         </section>
 
         <!-- Whitelist -->
         <section id="whitelist" class="tab-content">
-            <h2>Whitelist</h2>
-            <p class="description">Websites in this list will never be scanned or blocked.</p>
+            <h2>__MSG_whitelistTitle__</h2>
+            <p class="description">__MSG_whitelistDesc__</p>
 
             <div class="list-manager">
                 <div class="input-group">
                     <input type="text" id="whitelistInput" placeholder="example.com">
-                    <button id="addWhitelist" class="btn-primary">Add</button>
+                    <button id="addWhitelist" class="btn-primary">__MSG_addButton__</button>
                 </div>
                 <ul id="whitelistList" class="domain-list"></ul>
-                <div id="whitelistEmpty" class="empty-state">No whitelisted domains</div>
+                <div id="whitelistEmpty" class="empty-state">__MSG_noWhitelistedDomains__</div>
             </div>
         </section>
 
         <!-- Blacklist -->
         <section id="blacklist" class="tab-content">
-            <h2>Blacklist (Custom Block)</h2>
-            <p class="description">Manually add websites you want to block completely.</p>
+            <h2>__MSG_blacklistTitle__</h2>
+            <p class="description">__MSG_blacklistDesc__</p>
 
             <div class="list-manager">
                 <div class="input-group">
                     <input type="text" id="blacklistInput" placeholder="bad-site.com">
-                    <button id="addBlacklist" class="btn-danger">Block</button>
+                    <button id="addBlacklist" class="btn-danger">__MSG_blockBtn__</button>
                 </div>
                 <ul id="blacklistList" class="domain-list"></ul>
-                <div id="blacklistEmpty" class="empty-state">No manually blocked domains</div>
+                <div id="blacklistEmpty" class="empty-state">__MSG_noBlacklistedDomains__</div>
             </div>
         </section>
 
         <!-- Activity Log -->
         <section id="logs" class="tab-content">
             <div class="section-header">
-                <h2>Activity Log</h2>
-                <button id="clearLogs" class="btn-text text-danger">Clear Logs</button>
+                <h2>__MSG_activityLogTitle__</h2>
+                <button id="clearLogs" class="btn-text text-danger">__MSG_clearLogsBtn__</button>
             </div>
-            <p class="description">Recent blocked threats and redirects.</p>
+            <p class="description">__MSG_activityLogDesc__</p>
 
             <div class="card no-padding">
                 <table class="log-table">
                     <thead>
                         <tr>
-                            <th>Time</th>
-                            <th>Type</th>
-                            <th>Details</th>
+                            <th>__MSG_logTime__</th>
+                            <th>__MSG_logType__</th>
+                            <th>__MSG_logDetails__</th>
                         </tr>
                     </thead>
                     <tbody id="logTableBody">
                         <!-- Logs here -->
                     </tbody>
                 </table>
-                <div id="logsEmpty" class="empty-state">No activity recorded yet</div>
+                <div id="logsEmpty" class="empty-state">__MSG_logsEmpty__</div>
             </div>
         </section>
 
         <!-- About -->
         <section id="about" class="tab-content">
-            <h2>About</h2>
+            <h2>__MSG_aboutTitle__</h2>
             <div class="card">
-                <p><strong>Redirect Shield</strong> Version 2.2.1</p>
-                <p>Developed to protect your privacy and prevent unwanted redirects.</p>
+                <p><strong>__MSG_appTitle__</strong> __MSG_version__ 2.2.1</p>
+                <p>__MSG_aboutDesc__</p>
                 <div class="actions">
-                    <button id="resetAll" class="btn-text text-danger">Factory Reset</button>
+                    <button id="resetAll" class="btn-text text-danger">__MSG_factoryResetBtn__</button>
                 </div>
             </div>
         </section>
