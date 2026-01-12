@@ -1,0 +1,393 @@
+{
+    "version": "2.2.0",
+    "lastUpdated": "2025-12-05",
+    "totalTrackers": 43,
+    "categories": {
+        "analytics": {
+            "description": "Web analytics and user behavior tracking",
+            "trackers": [
+                {
+                    "name": "Google Analytics",
+                    "domains": [
+                        "google-analytics.com",
+                        "googletagmanager.com"
+                    ],
+                    "severity": "high",
+                    "description": "Google's web analytics service"
+                },
+                {
+                    "name": "Mixpanel",
+                    "domains": [
+                        "mixpanel.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Product analytics platform"
+                },
+                {
+                    "name": "Segment",
+                    "domains": [
+                        "segment.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Customer data platform"
+                },
+                {
+                    "name": "Amplitude",
+                    "domains": [
+                        "amplitude.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Product intelligence platform"
+                },
+                {
+                    "name": "Heap Analytics",
+                    "domains": [
+                        "heapanalytics.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Automatic event tracking"
+                },
+                {
+                    "name": "Hotjar",
+                    "domains": [
+                        "hotjar.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Heatmaps and session recordings"
+                },
+                {
+                    "name": "FullStory",
+                    "domains": [
+                        "fullstory.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Session replay and analytics"
+                },
+                {
+                    "name": "Crazy Egg",
+                    "domains": [
+                        "crazyegg.com"
+                    ],
+                    "severity": "low",
+                    "description": "Heatmap and A/B testing"
+                },
+                {
+                    "name": "Mouseflow",
+                    "domains": [
+                        "mouseflow.com"
+                    ],
+                    "severity": "low",
+                    "description": "Session replay and heatmaps"
+                },
+                {
+                    "name": "Chartbeat",
+                    "domains": [
+                        "chartbeat.com"
+                    ],
+                    "severity": "low",
+                    "description": "Real-time analytics"
+                },
+                {
+                    "name": "Kissmetrics",
+                    "domains": [
+                        "kissmetrics.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Customer engagement analytics"
+                },
+                {
+                    "name": "Yandex Metrica",
+                    "domains": [
+                        "mc.yandex.ru"
+                    ],
+                    "severity": "high",
+                    "description": "Russian analytics service"
+                }
+            ]
+        },
+        "advertising": {
+            "description": "Ad networks and retargeting platforms",
+            "trackers": [
+                {
+                    "name": "DoubleClick",
+                    "domains": [
+                        "doubleclick.net"
+                    ],
+                    "severity": "high",
+                    "description": "Google's ad serving platform"
+                },
+                {
+                    "name": "Google Ads",
+                    "domains": [
+                        "googleadservices.com"
+                    ],
+                    "severity": "high",
+                    "description": "Google advertising network"
+                },
+                {
+                    "name": "Criteo",
+                    "domains": [
+                        "criteo.com"
+                    ],
+                    "severity": "high",
+                    "description": "Retargeting platform"
+                },
+                {
+                    "name": "Outbrain",
+                    "domains": [
+                        "outbrain.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Content recommendation"
+                },
+                {
+                    "name": "Taboola",
+                    "domains": [
+                        "taboola.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Content discovery platform"
+                },
+                {
+                    "name": "AdRoll",
+                    "domains": [
+                        "adroll.com"
+                    ],
+                    "severity": "high",
+                    "description": "Retargeting and prospecting"
+                },
+                {
+                    "name": "The Trade Desk",
+                    "domains": [
+                        "adsrvr.org"
+                    ],
+                    "severity": "high",
+                    "description": "Programmatic advertising"
+                },
+                {
+                    "name": "Amazon Advertising",
+                    "domains": [
+                        "amazon-adsystem.com"
+                    ],
+                    "severity": "high",
+                    "description": "Amazon's ad network"
+                },
+                {
+                    "name": "RevContent",
+                    "domains": [
+                        "revcontent.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Native advertising"
+                },
+                {
+                    "name": "MGID",
+                    "domains": [
+                        "mgid.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Native advertising network"
+                }
+            ]
+        },
+        "socialMedia": {
+            "description": "Social media tracking pixels",
+            "trackers": [
+                {
+                    "name": "Facebook Pixel",
+                    "domains": [
+                        "facebook.com/tr",
+                        "connect.facebook.net"
+                    ],
+                    "severity": "high",
+                    "description": "Facebook conversion tracking"
+                },
+                {
+                    "name": "TikTok Pixel",
+                    "domains": [
+                        "analytics.tiktok.com"
+                    ],
+                    "severity": "high",
+                    "description": "TikTok advertising pixel"
+                },
+                {
+                    "name": "Reddit Pixel",
+                    "domains": [
+                        "pixel.reddit.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Reddit conversion tracking"
+                },
+                {
+                    "name": "Pinterest Tag",
+                    "domains": [
+                        "ct.pinterest.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Pinterest conversion tracking"
+                },
+                {
+                    "name": "Snapchat Pixel",
+                    "domains": [
+                        "sc-static.net"
+                    ],
+                    "severity": "medium",
+                    "description": "Snapchat advertising pixel"
+                },
+                {
+                    "name": "LinkedIn Insight Tag",
+                    "domains": [
+                        "linkedin.com/px"
+                    ],
+                    "severity": "medium",
+                    "description": "LinkedIn conversion tracking"
+                },
+                {
+                    "name": "Twitter Pixel",
+                    "domains": [
+                        "twitter.com/i/adsct"
+                    ],
+                    "severity": "medium",
+                    "description": "Twitter conversion tracking"
+                }
+            ]
+        },
+        "fingerprinting": {
+            "description": "Browser and device fingerprinting",
+            "trackers": [
+                {
+                    "name": "Canvas Fingerprinting",
+                    "patterns": [
+                        "fingerprint",
+                        "canvas"
+                    ],
+                    "severity": "critical",
+                    "description": "Canvas-based device fingerprinting"
+                },
+                {
+                    "name": "WebGL Fingerprinting",
+                    "patterns": [
+                        "webgl"
+                    ],
+                    "severity": "critical",
+                    "description": "WebGL-based fingerprinting"
+                },
+                {
+                    "name": "Audio Fingerprinting",
+                    "patterns": [
+                        "audio-context"
+                    ],
+                    "severity": "critical",
+                    "description": "Audio context fingerprinting"
+                }
+            ]
+        },
+        "mobileSdk": {
+            "description": "Mobile app attribution and analytics",
+            "trackers": [
+                {
+                    "name": "AppsFlyer",
+                    "domains": [
+                        "appsflyer.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Mobile attribution platform"
+                },
+                {
+                    "name": "Branch",
+                    "domains": [
+                        "branch.io"
+                    ],
+                    "severity": "medium",
+                    "description": "Deep linking and attribution"
+                }
+            ]
+        },
+        "other": {
+            "description": "Other tracking services",
+            "trackers": [
+                {
+                    "name": "ScoreCard Research",
+                    "domains": [
+                        "scorecardresearch.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Market research"
+                },
+                {
+                    "name": "Quantcast",
+                    "domains": [
+                        "quantserve.com"
+                    ],
+                    "severity": "medium",
+                    "description": "Audience measurement"
+                },
+                {
+                    "name": "New Relic",
+                    "domains": [
+                        "newrelic.com"
+                    ],
+                    "severity": "low",
+                    "description": "Application performance monitoring"
+                },
+                {
+                    "name": "Optimizely",
+                    "domains": [
+                        "optimizely.com"
+                    ],
+                    "severity": "low",
+                    "description": "A/B testing platform"
+                },
+                {
+                    "name": "VWO",
+                    "domains": [
+                        "vwo.com"
+                    ],
+                    "severity": "low",
+                    "description": "A/B testing and optimization"
+                },
+                {
+                    "name": "Intercom",
+                    "domains": [
+                        "intercom.io"
+                    ],
+                    "severity": "low",
+                    "description": "Customer messaging platform"
+                }
+            ]
+        }
+    },
+    "trackingParameters": [
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_term",
+        "utm_content",
+        "fbclid",
+        "gclid",
+        "ttclid",
+        "twclid",
+        "yclid",
+        "msclkid",
+        "mc_cid",
+        "mc_eid",
+        "_ga",
+        "_gl"
+    ],
+    "statistics": {
+        "byCategory": {
+            "analytics": 12,
+            "advertising": 10,
+            "socialMedia": 7,
+            "fingerprinting": 3,
+            "mobileSdk": 2,
+            "other": 6
+        },
+        "bySeverity": {
+            "critical": 3,
+            "high": 11,
+            "medium": 21,
+            "low": 8
+        }
+    }
+}

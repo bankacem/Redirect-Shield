@@ -1,0 +1,64 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_appName__",
+  "version": "2.2.1",
+  "description": "__MSG_appDesc__",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png"
+    },
+    "default_title": "__MSG_appTitle__"
+  },
+  "browser_action": {
+    "open_in_tab": true
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "contextMenus",
+    "notifications",
+    "webNavigation"
+  ],
+  "commands": {
+    "toggle-shield": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "__MSG_toggleShield__"
+    },
+    "whitelist-current": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+W",
+        "mac": "Command+Shift+W"
+      },
+      "description": "__MSG_whitelistCurrent__"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "anti_redirect_rules",
+        "enabled": true,
+        "path": "rules/rules.json"
+      }
+    ]
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

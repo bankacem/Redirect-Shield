@@ -1,0 +1,755 @@
+[
+    {
+        "id": 1,
+        "priority": 100,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "regexSubstitution": "\\0/html/blocked.html?url=\\1"
+            }
+        },
+        "condition": {
+            "regexFilter": "^(https?://.*(ad|track|click|pixel|analytics|beacon|telemetry)\\.(com|net|org|io)/.*redirect)",
+            "resourceTypes": [
+                "main_frame"
+            ]
+        }
+    },
+    {
+        "id": 2,
+        "priority": 90,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "extensionPath": "/icons/pixel.png"
+            }
+        },
+        "condition": {
+            "urlFilter": "||doubleclick.net^",
+            "resourceTypes": [
+                "script",
+                "image",
+                "xmlhttprequest",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "priority": 90,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "extensionPath": "/icons/pixel.png"
+            }
+        },
+        "condition": {
+            "urlFilter": "||google-analytics.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 4,
+        "priority": 90,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "extensionPath": "/icons/pixel.png"
+            }
+        },
+        "condition": {
+            "urlFilter": "||googletagmanager.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 5,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||facebook.com/tr^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 6,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||connect.facebook.net^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 7,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||hotjar.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 8,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||mc.yandex.ru^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 9,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||scorecardresearch.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 10,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||criteo.com^",
+            "resourceTypes": [
+                "script",
+                "image",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 11,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||outbrain.com^",
+            "resourceTypes": [
+                "script",
+                "image",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 12,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||taboola.com^",
+            "resourceTypes": [
+                "script",
+                "image",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 13,
+        "priority": 90,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||googleadservices.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 14,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||analytics.tiktok.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 15,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||pixel.reddit.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 16,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||ct.pinterest.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 17,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||sc-static.net^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 18,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||mixpanel.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 19,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||segment.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 20,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||amplitude.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 21,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||heapanalytics.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 22,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||fullstory.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 23,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||crazyegg.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 24,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||mouseflow.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 25,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||adroll.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 26,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||adsrvr.org^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 27,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||quantserve.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 28,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||chartbeat.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 29,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||newrelic.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 30,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||linkedin.com/px^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 31,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||twitter.com/i/adsct^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 32,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||optimizely.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 33,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||vwo.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 34,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||kissmetrics.com^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 35,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||intercom.io^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 36,
+        "priority": 85,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||amazon-adsystem.com^",
+            "resourceTypes": [
+                "script",
+                "image"
+            ]
+        }
+    },
+    {
+        "id": 37,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||revcontent.com^",
+            "resourceTypes": [
+                "script",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 38,
+        "priority": 75,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||mgid.com^",
+            "resourceTypes": [
+                "script",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 39,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||branch.io^",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 40,
+        "priority": 80,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "urlFilter": "||appsflyer.com^",
+            "resourceTypes": [
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 41,
+        "priority": 95,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "regexFilter": ".*(fingerprint|canvas|webgl|audio-context).*\\.js",
+            "resourceTypes": [
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 42,
+        "priority": 100,
+        "action": {
+            "type": "block"
+        },
+        "condition": {
+            "regexFilter": ".*(popunder|popup|pop-up|pop-under).*",
+            "resourceTypes": [
+                "sub_frame",
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 43,
+        "priority": 1,
+        "action": {
+            "type": "removeParams",
+            "removeParams": {
+                "params": [
+                    "utm_source",
+                    "utm_medium",
+                    "utm_campaign",
+                    "utm_term",
+                    "utm_content",
+                    "fbclid",
+                    "gclid",
+                    "ttclid",
+                    "twclid",
+                    "yclid",
+                    "msclkid",
+                    "mc_cid",
+                    "mc_eid",
+                    "_ga",
+                    "_gl"
+                ]
+            }
+        },
+        "condition": {
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 500,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||accounts.google.com^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame",
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 501,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||facebook.com/v15.0/dialog/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 502,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||facebook.com/dialog/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 503,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||appleid.apple.com^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame",
+                "script"
+            ]
+        }
+    },
+    {
+        "id": 504,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||login.microsoftonline.com^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame",
+                "script",
+                "xmlhttprequest"
+            ]
+        }
+    },
+    {
+        "id": 505,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||github.com/login/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 506,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||twitter.com/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 507,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||x.com/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    },
+    {
+        "id": 508,
+        "priority": 500,
+        "action": {
+            "type": "allow"
+        },
+        "condition": {
+            "urlFilter": "||linkedin.com/oauth^",
+            "resourceTypes": [
+                "main_frame",
+                "sub_frame"
+            ]
+        }
+    }
+]

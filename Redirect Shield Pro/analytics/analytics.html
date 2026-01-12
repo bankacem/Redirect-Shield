@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>__MSG_analyticsTitle__</title>
+    <link rel="stylesheet" href="analytics.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>🛡️ __MSG_securityInsightsTitle__</h1>
+                <button id="backBtn" class="btn-secondary">__MSG_closeDashboardBtn__</button>
+            </div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card" style="animation-delay: 0.1s;">
+                <div class="stat-icon">🚫</div>
+                <div class="stat-value" id="totalBlocked">0</div>
+                <div class="stat-label">__MSG_totalBlockedLabel__</div>
+            </div>
+
+            <div class="stat-card" style="animation-delay: 0.2s;">
+                <div class="stat-icon">📅</div>
+                <div class="stat-value" id="todayBlocked">0</div>
+                <div class="stat-label">__MSG_blockedTodayLabel__</div>
+            </div>
+
+            <div class="stat-card" style="animation-delay: 0.3s;">
+                <div class="stat-icon">📊</div>
+                <div class="stat-value" id="avgPerDay">0</div>
+                <div class="stat-label">__MSG_dailyAverageLabel__</div>
+            </div>
+
+            <div class="stat-card" style="animation-delay: 0.4s;">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-value" id="timeSaved">0</div>
+                <div class="stat-label">__MSG_secondsSavedLabel__</div>
+            </div>
+        </div>
+
+        <div class="chart-section">
+            <div class="chart-card">
+                <h2>📈 __MSG_protectionTrendTitle__</h2>
+                <div class="canvas-container">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h2>🎯 __MSG_topSourcesTitle__</h2>
+                <div id="topDomains" class="domain-list">
+                    <p class="empty-message">__MSG_analyzingDomains__</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="activity-section">
+            <div class="activity-controls">
+                <h2>📋 __MSG_realtimeLogTitle__</h2>
+                <div class="control-group">
+                    <input type="text" id="searchInput" placeholder="__MSG_searchPlaceholder__">
+                    <button id="clearLogsBtn" class="btn-danger">__MSG_clearHistoryBtn__</button>
+                </div>
+            </div>
+            <div id="activityLog" class="activity-log">
+                <p class="empty-message">__MSG_noActivity__</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- We'll use a local Chart.js if possible, or Fallback to custom drawing -->
+    <script src="analytics.js"></script>
+</body>
+
+</html>

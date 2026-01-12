@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>__MSG_optionsTitle__</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <span class="icon">🛡️</span>
+            <h1>__MSG_appTitle__</h1>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-tab="general">__MSG_generalNav__</button>
+            <button class="nav-btn" data-tab="whitelist">__MSG_whitelistNav__</button>
+            <button class="nav-btn" data-tab="blacklist">__MSG_blacklistNav__</button>
+            <button class="nav-btn" data-tab="logs">__MSG_logsNav__</button>
+            <button class="nav-btn" data-tab="about">__MSG_aboutNav__</button>
+        </nav>
+    </div>
+
+    <main class="content">
+        <!-- General Settings -->
+        <section id="general" class="tab-content active">
+            <h2>__MSG_generalSettingsTitle__</h2>
+            <div class="card">
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>__MSG_enableProtectionTitle__</h3>
+                        <p>__MSG_enableProtectionDesc__</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="masterToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>__MSG_showCounterTitle__</h3>
+                        <p>__MSG_showCounterDesc__</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="badgeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <h3>🔒 __MSG_lockSettingsTitle__</h3>
+                        <p>__MSG_lockSettingsDesc__</p>
+                    </div>
+                    <button id="setupPasswordBtn" class="btn-primary">__MSG_setupLockBtn__</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Whitelist -->
+        <section id="whitelist" class="tab-content">
+            <h2>__MSG_whitelistTitle__</h2>
+            <p class="description">__MSG_whitelistDesc__</p>
+
+            <div class="list-manager">
+                <div class="input-group">
+                    <input type="text" id="whitelistInput" placeholder="example.com">
+                    <button id="addWhitelist" class="btn-primary">__MSG_addButton__</button>
+                </div>
+                <ul id="whitelistList" class="domain-list"></ul>
+                <div id="whitelistEmpty" class="empty-state">__MSG_noWhitelistedDomains__</div>
+            </div>
+        </section>
+
+        <!-- Blacklist -->
+        <section id="blacklist" class="tab-content">
+            <h2>__MSG_blacklistTitle__</h2>
+            <p class="description">__MSG_blacklistDesc__</p>
+
+            <div class="list-manager">
+                <div class="input-group">
+                    <input type="text" id="blacklistInput" placeholder="bad-site.com">
+                    <button id="addBlacklist" class="btn-danger">__MSG_blockBtn__</button>
+                </div>
+                <ul id="blacklistList" class="domain-list"></ul>
+                <div id="blacklistEmpty" class="empty-state">__MSG_noBlacklistedDomains__</div>
+            </div>
+        </section>
+
+        <!-- Activity Log -->
+        <section id="logs" class="tab-content">
+            <div class="section-header">
+                <h2>__MSG_activityLogTitle__</h2>
+                <button id="clearLogs" class="btn-text text-danger">__MSG_clearLogsBtn__</button>
+            </div>
+            <p class="description">__MSG_activityLogDesc__</p>
+
+            <div class="card no-padding">
+                <table class="log-table">
+                    <thead>
+                        <tr>
+                            <th>__MSG_logTime__</th>
+                            <th>__MSG_logType__</th>
+                            <th>__MSG_logDetails__</th>
+                        </tr>
+                    </thead>
+                    <tbody id="logTableBody">
+                        <!-- Logs here -->
+                    </tbody>
+                </table>
+                <div id="logsEmpty" class="empty-state">__MSG_logsEmpty__</div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="tab-content">
+            <h2>__MSG_aboutTitle__</h2>
+            <div class="card">
+                <p><strong>__MSG_appTitle__</strong> __MSG_version__ 2.2.1</p>
+                <p>__MSG_aboutDesc__</p>
+                <div class="actions">
+                    <button id="resetAll" class="btn-text text-danger">__MSG_factoryResetBtn__</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="options.js"></script>
+</body>
+
+</html>
